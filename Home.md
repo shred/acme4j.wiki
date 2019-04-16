@@ -9,6 +9,7 @@ _acme4j_ is used by...
 ## Commercial Use
 
 * [midpoints GmbH](https://www.midpoints.de/de-solutions-LE4D): Let's Encrypt certificates for IBM Domino servers
+* [Tutanota](https://tutanota.com): Secure end-to-end encrypted emails. acme4j is used for offering whitelabel domains.
 
 ## Certificate Authorities
 
